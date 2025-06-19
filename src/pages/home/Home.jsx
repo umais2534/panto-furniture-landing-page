@@ -2,7 +2,7 @@ import React from 'react'
 import Hero from './Hero'
 import ChooseUs from './ChooseUs'
 import Products from '../shop/Products'
-import Expricences from './Expricences'
+import Expricences from './Expriences'
 import Materials from './Materials'
 import Testimonials from './Testimonials'
 

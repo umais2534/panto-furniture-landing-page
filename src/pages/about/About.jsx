@@ -1,7 +1,7 @@
 import React from 'react'
 
 import aboutBgImg from "../../assets/about-background.jpg"
-import Expricences from '../home/Expricences'
+import Expricences from '../home/Expriences'
 
 const About = () => {
   return (
